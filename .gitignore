@@ -1,0 +1,8 @@
+# Data files (too large for GitHub, download from Kaggle)
+*.csv
+
+# System files
+.~lock.*
+__pycache__/
+*.pyc
+.DS_Store
